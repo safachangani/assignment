@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import mobileIcon from '../assets/devicemobile.svg'
+import mobileIcon from '../assets/Devicemobile.svg'
 import mailIcon from '../assets/email.svg'
 import googleIcon from '../assets/google.svg'
 import appleIcon from '../assets/apple.svg'
